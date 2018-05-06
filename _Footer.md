@@ -1,0 +1,1 @@
+This is a component for [dojot](https://github.com/dojot) IoT platform.
